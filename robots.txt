@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-zv3eph.saturadar88.online/sitemap.xml
